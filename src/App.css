@@ -1,0 +1,279 @@
+:root {
+  color: #22211f;
+  background: #f8f5ef;
+  font-family:
+    "Segoe UI",
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(248, 245, 239, 0.95)),
+    #f8f5ef;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  width: 100%;
+  min-height: 100vh;
+  padding: max(18px, env(safe-area-inset-top)) 14px max(28px, env(safe-area-inset-bottom));
+}
+
+.app-card {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 22px 18px 24px;
+  background: #fffdf8;
+  border: 1px solid #e4ded1;
+  border-radius: 8px;
+  box-shadow: 0 18px 40px rgba(54, 45, 31, 0.08);
+}
+
+.app-header {
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #6f5d38;
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  color: #1f1d1a;
+  font-size: clamp(2rem, 10vw, 2.55rem);
+  line-height: 1.02;
+  letter-spacing: 0;
+}
+
+.intro {
+  margin: 12px 0 0;
+  color: #5a554b;
+  font-size: 1.08rem;
+  line-height: 1.45;
+}
+
+.step-block {
+  padding: 18px 0;
+  border-top: 1px solid #ebe4d8;
+}
+
+.field-label,
+.small-label {
+  display: block;
+  color: #24221f;
+  font-weight: 800;
+}
+
+.field-label {
+  margin-bottom: 10px;
+  font-size: 1.13rem;
+}
+
+.small-label {
+  margin: 14px 0 7px;
+  font-size: 1rem;
+}
+
+.file-input,
+.text-input,
+.select-input {
+  width: 100%;
+  min-height: 54px;
+  border: 2px solid #cfc5b6;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1f1d1a;
+  font-size: 1.12rem;
+}
+
+.file-input {
+  padding: 13px 12px;
+}
+
+.text-input,
+.select-input {
+  padding: 0 14px;
+}
+
+.text-input:focus,
+.select-input:focus,
+.file-input:focus {
+  outline: 3px solid #f4c95d;
+  outline-offset: 2px;
+  border-color: #7a622c;
+}
+
+.choice-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.choice-button {
+  min-height: 54px;
+  border: 2px solid #bdb3a5;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #2d2923;
+  font-size: 1.03rem;
+  font-weight: 800;
+}
+
+.choice-button.active {
+  border-color: #0f6d58;
+  background: #e4f4ee;
+  color: #0d4e40;
+}
+
+.preview-box {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px solid #e4ded1;
+  border-radius: 8px;
+  background: #fbf8f0;
+}
+
+.preview-box img {
+  display: block;
+  width: 100%;
+  max-height: 240px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.preview-box p,
+.hint {
+  margin: 10px 0 0;
+  color: #645d52;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.result-box {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 8px;
+  background: #eef7f3;
+  color: #0f4d3f;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.calibration-box {
+  margin-top: 4px;
+  padding: 14px;
+  border: 1px solid #ded5c6;
+  border-radius: 8px;
+  background: #fbf8f0;
+}
+
+.calibration-box summary {
+  min-height: 44px;
+  color: #29251f;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 44px;
+  cursor: pointer;
+}
+
+.calibration-box p {
+  margin: 6px 0 12px;
+  color: #5f584f;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.message {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 1.02rem;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.message.error {
+  border: 2px solid #c94432;
+  background: #fff1ee;
+  color: #8f2418;
+}
+
+.message.info {
+  border: 2px solid #0f6d58;
+  background: #e8f6f0;
+  color: #0d4e40;
+}
+
+.actions {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.primary-button,
+.secondary-button {
+  width: 100%;
+  min-height: 60px;
+  border-radius: 8px;
+  font-size: 1.13rem;
+  font-weight: 900;
+}
+
+.primary-button {
+  border: 2px solid #0b5a49;
+  background: #0f6d58;
+  color: #ffffff;
+  box-shadow: 0 10px 18px rgba(15, 109, 88, 0.22);
+}
+
+.secondary-button {
+  border: 2px solid #a68d52;
+  background: #fff9e8;
+  color: #4f3f18;
+}
+
+.primary-button:active,
+.secondary-button:active,
+.choice-button:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 380px) {
+  .app-card {
+    padding: 20px 14px 22px;
+  }
+
+  .choice-row {
+    grid-template-columns: 1fr;
+  }
+}
